@@ -1,1 +1,3 @@
-# My-helper
+# Мой помощник
+
+Android-приложение на Kotlin и Jetpack Compose.
